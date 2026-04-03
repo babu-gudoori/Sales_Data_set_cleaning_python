@@ -1,0 +1,42 @@
+CustomerID,Name,Age,Gender,City,Salary,Product,PurchaseAmount,PaymentMethod,Rating,Date,Month,Day
+10,Anitha Sharma,39,Male,Chennai,74971.0,Smartwatch,36257,Debit Card,4.0,2024-01-03,January,3
+16,Anitha Sharma,41,Male,Bangalore,56868.0,Mobile,29148,Debit Card,4.0,2024-02-01,February,1
+19,David Raju,53,Male,Delhi,30250.0,Laptop,40496,Credit Card,4.0,2024-01-16,January,16
+185,David Raju,47,Female,Chennai,56868.0,Tablet,37368,Cash,3.0,2024-04-24,April,24
+99,Ravi Kumar,31,Female,Kolkata,56868.0,Mobile,10515,UPI,3.0,2024-04-18,April,18
+17,Anitha Sharma,55,Male,Pune,60427.0,Laptop,16991,Cash,4.0,2024-03-02,March,2
+94,Ravi Kumar,38,Male,Delhi,56868.0,Headphones,39532,Cash,5.0,2024-03-24,March,24
+103,John Mathew,52,Female,Hyderabad,87024.0,Headphones,24410,Cash,1.0,2024-02-20,February,20
+153,Anitha Sharma,43,Male,Hyderabad,56868.0,Smartwatch,41013,UPI,2.0,2024-04-12,April,12
+25,Sneha Gupta,46,Male,Kolkata,35649.0,Headphones,3124,Debit Card,4.0,2024-04-12,April,12
+165,Latha Iyer,44,Male,Chennai,56868.0,Headphones,11063,Credit Card,4.0,2024-02-05,February,5
+136,John Mathew,55,Female,Pune,56868.0,Headphones,44133,Debit Card,3.0,2024-02-06,February,6
+66,David Raju,31,Male,Hyderabad,56868.0,Smartwatch,46269,Cash,5.0,2024-01-19,January,19
+43,Asha Nair,37,Male,Hyderabad,56868.0,Headphones,37884,Cash,2.0,2024-04-01,April,1
+83,Asha Nair,25,Female,Hyderabad,56868.0,Mobile,37962,Debit Card,2.0,2024-01-16,January,16
+52,Priya Reddy,54,Male,Chennai,79174.0,Laptop,5408,Debit Card,5.0,2024-04-05,April,5
+77,Anitha Sharma,55,Male,Kolkata,81996.0,Tablet,11170,Debit Card,2.0,2024-01-17,January,17
+79,Ravi Kumar,46,Male,Mumbai,56868.0,Smartwatch,40406,Cash,5.0,2024-01-29,January,29
+113,Sneha Gupta,48,Male,Hyderabad,56868.0,Tablet,26590,Credit Card,2.0,2024-02-27,February,27
+47,Priya Reddy,39,Male,Chennai,27982.0,Smartwatch,20645,Cash,1.0,2024-04-21,April,21
+160,Latha Iyer,22,Female,Mumbai,56868.0,Laptop,43229,Credit Card,1.0,2024-03-04,March,4
+37,Ravi Kumar,47,Female,Bangalore,56868.0,Headphones,22953,Cash,3.0,2024-02-13,February,13
+114,Sneha Gupta,24,Female,Mumbai,56868.0,Mobile,8934,Credit Card,4.0,2024-03-07,March,7
+12,John Mathew,50,Female,Delhi,56868.0,Mobile,36843,Debit Card,4.0,2024-03-26,March,26
+156,Latha Iyer,29,Female,Delhi,56868.0,Tablet,11488,Debit Card,2.0,2024-02-18,February,18
+40,Latha Iyer,32,Male,Hyderabad,56868.0,Smartwatch,9433,Debit Card,5.0,2024-02-24,February,24
+48,Ravi Kumar,23,Male,Kolkata,56868.0,Laptop,17765,Cash,5.0,2024-03-17,March,17
+95,Priya Reddy,50,Male,Mumbai,56868.0,Laptop,34566,UPI,2.0,2024-03-31,March,31
+164,Priya Reddy,28,Male,Mumbai,56868.0,Laptop,3221,Debit Card,5.0,2024-01-12,January,12
+4,David Raju,44,Female,Kolkata,56868.0,Smartwatch,14101,UPI,2.0,2024-01-30,January,30
+106,Latha Iyer,21,Male,Chennai,53130.0,Smartwatch,24622,Cash,2.0,2024-03-26,March,26
+84,Rahul Verma,47,Female,Delhi,56868.0,Laptop,39374,Credit Card,2.0,2024-03-02,March,2
+197,Ravi Kumar,20,Male,Mumbai,56868.0,Mobile,13228,Cash,2.0,2024-02-11,February,11
+175,Anitha Sharma,21,Female,Delhi,56868.0,Laptop,47685,Credit Card,3.0,2024-04-06,April,6
+211,Ravi Kumar,30,Male,Mumbai,5000000.0,Laptop,25000,Credit Card,5.0,2024-02-15,February,15
+161,Rahul Verma,37,Male,Kolkata,45610.0,Mobile,39971,Cash,1.0,2024-02-08,February,8
+150,John Mathew,53,Female,Chennai,43032.0,Smartwatch,40275,Cash,5.0,2024-03-04,March,4
+131,Sneha Gupta,46,Female,Delhi,56868.0,Laptop,47753,Credit Card,5.0,2024-02-11,February,11
+117,John Mathew,52,Male,Bangalore,76908.0,Mobile,33876,Debit Card,5.0,2024-03-14,March,14
+214,Priya Reddy,32,Female,Bangalore,8500000.0,Smartwatch,5000,Cash,3.0,2024-04-20,April,20
+189,Kiran Patel,28,Male,Delhi,61915.0,Smartwatch,44099,Cash,3.0,2024-04-02,April,2

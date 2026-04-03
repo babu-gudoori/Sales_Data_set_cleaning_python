@@ -1,0 +1,215 @@
+CustomerID,Name,Age,Gender,City,Salary,Product,PurchaseAmount,PaymentMethod,Rating,Date
+10,Anita Sharma,39,Male,Chennai,74971.0,Smartwatch,36257,Debit Card,4.0,2024-01-03
+198,PRIYA REDDY,120,Male,Delhi,49432.0,Smartwatch,45627,Credit Card,2.0,2024-04-12
+67,PRIYA REDDY,120,Female,Pune,,Tablet,45907,UPI,4.0,2024-04-30
+192,latha iyer,120,Female,Bangalore,,Tablet,37306,Cash,1.0,2024-01-03
+118,SNEHA GUPTA,55,Male,Hyderabad,,Headphones,-2000,Cash,5.0,2024-01-10
+112,ANITA SHARMA,120,Female,Delhi,,Mobile,-2000,Debit Card,4.0,2024-01-06
+16,anita sharma,41,Male,Bangalore,,Mobile,29148,Debit Card,4.0,2024-02-01
+87,latha iyer,120,Female,Pune,,Smartwatch,-2000,Debit Card,2.0,2024-04-06
+76,kiran patel,120,Male,Pune,38900.0,Laptop,23356,Credit Card,5.0,2024-01-27
+145,LATHA IYER,120,Male,Mumbai,,Headphones,38456,Cash,,2024-04-13
+183,john mathew,40,Female,Mumbai,,Headphones,-2000,UPI,,2024-04-11
+171,Asha Nair,120,Female,Delhi,,Smartwatch,40416,UPI,2.0,2024-03-25
+142,ANITA SHARMA,120,Female,Pune,,Tablet,41780,Credit Card,2.0,2024-03-02
+74,david raj,120,Female,Delhi,73645.0,Headphones,44420,Cash,5.0,2024-02-22
+179,raHUl veRMA,51,Male,Chennai,,Smartwatch,-2000,Credit Card,4.0,2024-01-14
+168,Latha Iyer,120,Female,Bangalore,,Tablet,-2000,Credit Card,3.0,2024-02-18
+191,kiran patel,52,Female,Chennai,67347.0,Mobile,-2000,UPI,2.0,2024-03-04
+19,daviD raj,53,Male,Delhi,30250.0,Laptop,40496,Credit Card,4.0,2024-01-16
+46,sneha gupta,54,Male,Bangalore,,Tablet,-2000,UPI,2.0,2024-02-07
+185,DAVID RAJ,47,Female,Chennai,,Tablet,37368,Cash,3.0,2024-04-24
+99,RAVI KUMAR,31,Female,Kolkata,56868.0,Mobile,10515,UPI,3.0,2024-04-18
+169,Kiran Patel,120,Male,Delhi,38094.0,Smartwatch,-2000,Credit Card,4.0,2024-04-12
+212,ANITA SHARMA,28,Female,Delhi,45000.0,Mobile,1200000,Debit Card,4.0,2024-03-10
+196,kIraN PAtEl,120,Male,Chennai,75680.0,Smartwatch,45679,Credit Card,,2024-03-06
+149,RAVI KUMAR,34,Male,Bangalore,,Mobile,-2000,Debit Card,2.0,2024-02-08
+105,Kiran Patel,50,Female,Mumbai,65327.0,Laptop,-2000,Credit Card,2.0,2024-03-11
+31,kiran patel,32,Male,Hyderabad,,Smartwatch,-2000,Cash,,2024-03-14
+26,PRIYA REDDY,120,Male,Kolkata,55847.0,Mobile,-2000,Debit Card,2.0,2024-01-29
+176,ANita sHarma,120,Male,Kolkata,,Smartwatch,40177,Credit Card,3.0,2024-01-16
+17,ANITA SHARMA,55,Male,Pune,60427.0,Laptop,16991,Cash,4.0,2024-03-02
+56,rAHUl vErMA,120,Female,Hyderabad,,Smartwatch,-2000,UPI,2.0,2024-02-04
+139,kiran patel,120,Male,Pune,,Mobile,-2000,Debit Card,5.0,2024-03-27
+159,aNiTA shaRmA,120,Male,Delhi,,Mobile,8513,Credit Card,2.0,2024-01-25
+94,ravi kumar,38,Male,Delhi,,Headphones,39532,Cash,5.0,2024-03-24
+70,pRIYA REDDy,48,Female,Pune,33612.0,Tablet,-2000,Credit Card,2.0,2024-01-17
+103,JOHN MATHEW,52,Female,Hyderabad,87024.0,Headphones,24410,Cash,1.0,2024-02-20
+172,sneha gupta,120,Female,Kolkata,53210.0,Laptop,-2000,Credit Card,5.0,2024-04-05
+153,Anita Sharma,43,Male,Hyderabad,,Smartwatch,41013,UPI,2.0,2024-04-12
+98,rahul verma,120,Female,Pune,,Mobile,45416,Cash,5.0,2024-02-16
+85,Priya Reddy,120,Male,Kolkata,43256.0,Headphones,38263,Debit Card,1.0,2024-01-24
+102,Priya Reddy,120,Male,Pune,,Smartwatch,8223,Debit Card,1.0,2024-04-07
+59,JOHN MATHEW,52,Male,Chennai,,Tablet,-2000,UPI,3.0,2024-04-02
+61,Priya Reddy,120,Male,Kolkata,,Laptop,-2000,Cash,4.0,2024-03-25
+80,latha iyer,120,Female,Pune,88178.0,Laptop,-2000,Cash,,2024-01-14
+162,JOHN MAThEw,120,Male,Kolkata,,Smartwatch,-2000,Debit Card,1.0,2024-03-22
+110,Ravi Kumar,120,Male,Kolkata,,Headphones,-2000,Debit Card,2.0,2024-03-04
+128,latha iyer,120,Female,Kolkata,,Smartwatch,25460,Credit Card,5.0,2024-03-06
+96,Asha Nair,53,Female,Chennai,,Headphones,-2000,UPI,,2024-03-23
+129,rahul VeRmA,120,Female,Pune,,Headphones,-2000,Debit Card,,2024-01-15
+137,Ravi Kumar,25,Male,Bangalore,52386.0,Laptop,-2000,Credit Card,,2024-04-21
+39,Priya Reddy,29,Male,Mumbai,68873.0,Smartwatch,-2000,Debit Card,3.0,2024-01-22
+25,Sneha Gupta,46,Male,Kolkata,35649.0,Headphones,3124,Debit Card,4.0,2024-04-12
+69,LATHA IYER,120,Male,Kolkata,,Tablet,2030,Cash,3.0,2024-04-09
+120,Ravi Kumar,53,Female,Bangalore,,Mobile,-2000,UPI,3.0,2024-01-26
+30,SNEHA GUPTA,48,Female,Kolkata,84059.0,Laptop,-2000,UPI,2.0,2024-03-27
+20,latha iyer,22,Female,Pune,,Tablet,-2000,Credit Card,3.0,2024-02-20
+186,ravi kumar,49,Male,Kolkata,,Headphones,-2000,Credit Card,,2024-04-26
+97,sneha gupta,120,Female,Chennai,72430.0,Tablet,6841,Debit Card,3.0,2024-03-24
+165,latha IYEr,44,Male,Chennai,,Headphones,11063,Credit Card,4.0,2024-02-05
+68,Sneha Gupta,120,Female,Mumbai,,Mobile,-2000,UPI,2.0,2024-02-18
+6,aNitA SHARma,120,Female,Hyderabad,,Mobile,-2000,Cash,,2024-02-28
+136,john mathew,55,Female,Pune,,Headphones,44133,Debit Card,3.0,2024-02-06
+57,david raj,120,Female,Hyderabad,26891.0,Mobile,21865,Cash,1.0,2024-01-29
+200,kIrAn pATel,46,Male,Delhi,47703.0,Tablet,-2000,Debit Card,1.0,2024-01-27
+174,ASHA NAIR,120,Female,Chennai,,Laptop,48081,UPI,3.0,2024-03-23
+138,Kiran Patel,120,Male,Chennai,,Smartwatch,-2000,Credit Card,5.0,2024-02-29
+66,DAVID RAJ,31,Male,Hyderabad,,Smartwatch,46269,Cash,5.0,2024-01-19
+109,Ravi Kumar,120,Female,Delhi,,Tablet,3899,Debit Card,3.0,2024-04-20
+182,JOHN MATHEW,120,Female,Kolkata,58712.0,Mobile,28474,Debit Card,,2024-01-17
+32,priYA REdDY,49,Male,Kolkata,,Mobile,-2000,Cash,5.0,2024-04-14
+13,SNEHA GUPTA,120,Male,Bangalore,39725.0,Tablet,2878,Credit Card,1.0,2024-01-10
+36,RAHUL VERMA,120,Female,Pune,,Mobile,42280,Cash,5.0,2024-03-13
+29,SnEHA GUpTa,120,Female,Delhi,79639.0,Tablet,20303,Cash,5.0,2024-03-18
+43,Asha naiR,37,Male,Hyderabad,,Headphones,37884,Cash,,2024-04-01
+83,asha nair,25,Female,Hyderabad,,Mobile,37962,Debit Card,,2024-01-16
+101,PRIYA REDDY,50,Female,Pune,,Headphones,-2000,Cash,2.0,2024-04-14
+146,kIRAn pATeL,120,Female,Bangalore,75395.0,Headphones,-2000,Cash,4.0,2024-02-18
+52,PRIYA REDDY,54,Male,Chennai,79174.0,Laptop,5408,Debit Card,5.0,2024-04-05
+121,DAVID RAJ,39,Male,Delhi,86709.0,Mobile,-2000,UPI,1.0,2024-01-11
+173,DaviD rAj,120,Male,Hyderabad,79481.0,Tablet,-2000,Cash,2.0,2024-03-07
+77,Anita Sharma,55,Male,Kolkata,81996.0,Tablet,11170,Debit Card,2.0,2024-01-17
+42,David Raj,120,Female,Mumbai,,Tablet,17588,Debit Card,4.0,2024-02-01
+151,Ravi Kumar,120,Female,Mumbai,,Headphones,-2000,Credit Card,2.0,2024-02-08
+79,ravi kumar,46,Male,Mumbai,,Smartwatch,40406,Cash,5.0,2024-01-29
+127,RAVI KUMAR,55,Female,Delhi,43913.0,Headphones,-2000,Debit Card,5.0,2024-03-28
+27,ravI KUMar,36,Female,Hyderabad,,Tablet,-2000,Cash,5.0,2024-03-06
+143,JOHN MATHEW,120,Female,Kolkata,60226.0,Mobile,46086,Cash,5.0,2024-03-31
+113,sNEhA GUptA,48,Male,Hyderabad,,Tablet,26590,Credit Card,,2024-02-27
+125,DAVID RAJ,120,Male,Hyderabad,,Smartwatch,31465,Credit Card,5.0,2024-02-15
+3,Priya Reddy,41,Male,Mumbai,,Tablet,-2000,UPI,,2024-02-28
+78,DAVID RAJ,31,Male,Bangalore,,Mobile,-2000,UPI,2.0,2024-02-03
+47,PRIYA REDDY,39,Male,Chennai,27982.0,Smartwatch,20645,Cash,1.0,2024-04-21
+160,Latha IyER,22,Female,Mumbai,,Laptop,43229,Credit Card,1.0,2024-03-04
+119,John Mathew,120,Female,Pune,,Mobile,37630,Credit Card,4.0,2024-03-05
+91,Rahul VERmA,120,Female,Delhi,,Tablet,23750,Debit Card,2.0,2024-01-10
+86,kirAN pAtEl,120,Female,Bangalore,,Tablet,38697,UPI,2.0,2024-01-21
+144,sneha gupta,27,Male,Delhi,60170.0,Mobile,-2000,UPI,,2024-01-27
+37,ravi kumar,47,Female,Bangalore,,Headphones,22953,Cash,3.0,2024-02-13
+185,DAVID RAJ,47,Female,Chennai,,Tablet,37368,Cash,3.0,2024-04-24
+62,JOHN MATHEW,22,Female,Kolkata,,Laptop,-2000,UPI,,2024-01-19
+23,sneha gupta,120,Female,Kolkata,28329.0,Headphones,19632,UPI,3.0,2024-04-08
+141,KIRAN PATEL,120,Female,Chennai,63172.0,Tablet,-2000,Credit Card,1.0,2024-03-26
+114,SNEHA GUPTA,24,Female,Mumbai,,Mobile,8934,Credit Card,4.0,2024-03-07
+34,PRIYA REDDY,120,Male,Chennai,,Smartwatch,6780,Credit Card,2.0,2024-02-19
+12,john mathew,50,Female,Delhi,,Mobile,36843,Debit Card,4.0,2024-03-26
+30,SNEHA GUPTA,48,Female,Kolkata,84059.0,Laptop,-2000,UPI,2.0,2024-03-27
+181,Sneha Gupta,47,Male,Kolkata,38541.0,Laptop,-2000,Debit Card,5.0,2024-03-09
+7,JOHN MATHEW,120,Female,Delhi,,Mobile,-2000,UPI,1.0,2024-04-20
+28,ANITA SHARMA,120,Male,Pune,53577.0,Smartwatch,36787,Debit Card,4.0,2024-01-09
+133,ASHA NAIR,120,Female,Hyderabad,,Headphones,24118,Debit Card,1.0,2024-02-06
+199,David Raj,45,Female,Kolkata,,Tablet,-2000,UPI,3.0,2024-01-26
+147,ANIta SHarma,120,Female,Kolkata,40051.0,Headphones,24185,Debit Card,2.0,2024-04-29
+5,Kiran Patel,34,Female,Chennai,,Mobile,-2000,Credit Card,,2024-02-04
+33,DAVID RAJ,120,Male,Pune,,Headphones,18486,Debit Card,5.0,2024-03-03
+116,ANITA SHARMA,48,Female,Pune,47768.0,Smartwatch,-2000,Debit Card,2.0,2024-04-01
+155,SNEHA GUPTA,120,Female,Hyderabad,,Tablet,-2000,Debit Card,4.0,2024-01-06
+123,RAHUL VERMA,24,Male,Mumbai,,Headphones,-2000,Credit Card,3.0,2024-04-20
+154,LaThA IYeR,50,Male,Mumbai,84973.0,Smartwatch,-2000,Cash,4.0,2024-03-09
+115,Rahul Verma,120,Female,Pune,54246.0,Smartwatch,-2000,Credit Card,1.0,2024-01-18
+11,Anita Sharma,39,Male,Bangalore,82541.0,Laptop,-2000,UPI,5.0,2024-04-08
+63,Rahul Verma,29,Female,Kolkata,,Tablet,-2000,UPI,3.0,2024-04-19
+126,ravi kumar,120,Female,Delhi,25535.0,Headphones,-2000,Debit Card,4.0,2024-02-16
+156,Latha Iyer,29,Female,Delhi,,Tablet,11488,Debit Card,2.0,2024-02-18
+177,PRIYA REDDY,120,Male,Delhi,,Smartwatch,-2000,Cash,2.0,2024-03-03
+1,anita sharma,37,Male,Bangalore,73265.0,Smartwatch,-2000,UPI,1.0,2024-01-12
+193,latha iyer,36,Male,Hyderabad,,Smartwatch,-2000,Cash,,2024-02-21
+163,Kiran Patel,120,Male,Chennai,,Headphones,-2000,UPI,5.0,2024-02-07
+71,David Raj,120,Male,Chennai,,Tablet,23698,Cash,1.0,2024-01-19
+166,RAHUL VERMA,120,Female,Bangalore,,Smartwatch,41914,Cash,1.0,2024-01-18
+65,ANITA SHARMA,39,Male,Chennai,77176.0,Tablet,-2000,Cash,2.0,2024-02-01
+45,SNEHA GUPTA,120,Female,Pune,,Tablet,17975,UPI,,2024-01-25
+140,priya reddy,120,Female,Hyderabad,51269.0,Mobile,-2000,Debit Card,2.0,2024-01-01
+41,sneha gupta,41,Female,Kolkata,57125.0,Headphones,-2000,Credit Card,4.0,2024-01-23
+124,SNehA gupta,120,Male,Kolkata,84133.0,Tablet,-2000,Credit Card,2.0,2024-03-04
+24,jOHn mATHEW,120,Male,Hyderabad,,Laptop,24949,Credit Card,,2024-01-14
+187,John Mathew,39,Female,Hyderabad,,Tablet,-2000,Credit Card,1.0,2024-02-20
+157,Latha Iyer,120,Female,Kolkata,,Headphones,31700,Debit Card,2.0,2024-01-18
+82,PRIYA REDDY,120,Female,Pune,,Headphones,-2000,Debit Card,2.0,2024-03-28
+40,LaTHa iYEr,32,Male,Hyderabad,,Smartwatch,9433,Debit Card,5.0,2024-02-24
+213,John Mathew,45,Male,Chennai,30000.0,Headphones,850000,UPI,2.0,2024-01-05
+48,ravi kUmaR,23,Male,Kolkata,,Laptop,17765,Cash,5.0,2024-03-17
+95,PRIYA REDDY,50,Male,Mumbai,,Laptop,34566,UPI,2.0,2024-03-31
+164,prIYA reddy,28,Male,Mumbai,,Laptop,3221,Debit Card,5.0,2024-01-12
+44,ASHA NAIR,21,Female,Bangalore,51502.0,Tablet,-2000,Cash,5.0,2024-03-08
+148,anita sharma,46,Male,Bangalore,29409.0,Smartwatch,-2000,UPI,2.0,2024-04-04
+4,david raj,44,Female,Kolkata,,Smartwatch,14101,UPI,,2024-01-30
+106,latha iyER,21,Male,Chennai,53130.0,Smartwatch,24622,Cash,2.0,2024-03-26
+54,Ravi Kumar,120,Male,Hyderabad,40002.0,Tablet,39264,Credit Card,4.0,2024-03-07
+134,ANITA SHARMA,120,Female,Bangalore,,Smartwatch,-2000,Credit Card,1.0,2024-03-19
+194,AnitA shARMA,120,Male,Hyderabad,41022.0,Headphones,-2000,UPI,3.0,2024-03-26
+169,Kiran Patel,120,Male,Delhi,38094.0,Smartwatch,-2000,Credit Card,4.0,2024-04-12
+199,David Raj,45,Female,Kolkata,,Tablet,-2000,UPI,3.0,2024-01-26
+50,PRIYA REDDY,25,Male,Bangalore,61175.0,Mobile,-2000,Cash,,2024-03-17
+81,aSha NAIr,120,Female,Delhi,,Laptop,47491,Credit Card,4.0,2024-02-27
+35,joHn mATHEW,120,Male,Chennai,,Headphones,36772,Cash,2.0,2024-02-04
+8,anita sharma,120,Male,Mumbai,,Smartwatch,17976,UPI,,2024-04-23
+111,ASHA NAIR,120,Male,Pune,52820.0,Headphones,40982,Debit Card,3.0,2024-01-14
+92,DaViD raj,31,Male,Bangalore,,Headphones,-2000,Debit Card,,2024-02-10
+84,RAHUL VERMA,47,Female,Delhi,,Laptop,39374,Credit Card,,2024-03-02
+190,prIYa REdDy,28,Female,Pune,30521.0,Smartwatch,-2000,UPI,,2024-04-22
+195,john mathew,28,Male,Mumbai,,Smartwatch,-2000,Credit Card,3.0,2024-01-17
+90,rahul verma,44,Female,Hyderabad,51022.0,Headphones,-2000,UPI,3.0,2024-03-14
+9,David Raj,41,Female,Mumbai,,Laptop,-2000,Credit Card,5.0,2024-04-26
+14,ravi kumar,120,Male,Delhi,,Headphones,15540,Cash,2.0,2024-04-10
+60,Kiran Patel,51,Female,Delhi,,Tablet,-2000,Cash,3.0,2024-04-21
+184,ANITA SHARMA,120,Female,Mumbai,46449.0,Laptop,-2000,Debit Card,1.0,2024-04-11
+132,asHa NAIR,50,Male,Chennai,,Mobile,-2000,Credit Card,,2024-03-31
+18,Priya Reddy,23,Female,Hyderabad,,Tablet,-2000,Cash,,2024-04-03
+167,kiran patel,120,Female,Kolkata,,Headphones,-2000,Credit Card,3.0,2024-02-11
+73,KIran PAteL,120,Male,Bangalore,27971.0,Tablet,33784,UPI,2.0,2024-04-23
+5,Kiran Patel,34,Female,Chennai,,Mobile,-2000,Credit Card,,2024-02-04
+135,latha iyer,23,Male,Hyderabad,,Tablet,-2000,UPI,,2024-04-08
+178,DAVid raj,120,Male,Bangalore,,Smartwatch,-2000,Cash,,2024-03-03
+197,ravi kumar,20,Male,Mumbai,,Mobile,13228,Cash,2.0,2024-02-11
+64,DAVID RAJ,120,Male,Delhi,29484.0,Tablet,16408,Cash,1.0,2024-04-07
+55,Asha Nair,120,Female,Hyderabad,,Headphones,-2000,UPI,2.0,2024-02-12
+108,DAVID RAJ,120,Female,Pune,36945.0,Laptop,-2000,UPI,3.0,2024-01-26
+51,ASHA NAIR,120,Female,Pune,,Laptop,46548,Debit Card,,2024-03-16
+175,aNita SharMa,21,Female,Delhi,,Laptop,47685,Credit Card,3.0,2024-04-06
+211,ravI kUMAR,30,Male,Mumbai,5000000.0,Laptop,25000,Credit Card,5.0,2024-02-15
+170,Kiran Patel,120,Female,Bangalore,,Mobile,18059,Cash,4.0,2024-01-10
+59,JOHN MATHEW,52,Male,Chennai,,Tablet,-2000,UPI,3.0,2024-04-02
+49,latha iyer,120,Female,Mumbai,,Tablet,38765,UPI,2.0,2024-03-21
+89,latha iyer,120,Male,Kolkata,,Tablet,23003,UPI,4.0,2024-04-05
+22,DAVID RAJ,26,Female,Hyderabad,83308.0,Smartwatch,-2000,Debit Card,5.0,2024-01-27
+58,ANITA SHARMA,27,Female,Pune,,Headphones,-2000,Credit Card,4.0,2024-03-11
+161,rAHUL VERmA,37,Male,Kolkata,45610.0,Mobile,39971,Cash,1.0,2024-02-08
+96,Asha Nair,53,Female,Chennai,,Headphones,-2000,UPI,,2024-03-23
+188,Kiran PAtel,120,Male,Mumbai,29641.0,Headphones,7354,UPI,3.0,2024-02-17
+130,RAHul VERMA,120,Male,Kolkata,69612.0,Laptop,39023,Credit Card,1.0,2024-02-26
+38,RAHUL VERMA,120,Male,Mumbai,26270.0,Tablet,16194,UPI,1.0,2024-02-01
+158,DAVID RAJ,54,Male,Kolkata,80489.0,Laptop,-2000,Credit Card,,2024-01-30
+41,sneha gupta,41,Female,Kolkata,57125.0,Headphones,-2000,Credit Card,4.0,2024-01-23
+2,priya reddy,21,Female,Bangalore,,Laptop,-2000,Debit Card,3.0,2024-01-20
+53,Latha Iyer,48,Female,Pune,,Tablet,-2000,Cash,1.0,2024-03-17
+150,John Mathew,53,Female,Chennai,43032.0,Smartwatch,40275,Cash,5.0,2024-03-04
+131,SNEHA GUPTA,46,Female,Delhi,,Laptop,47753,Credit Card,5.0,2024-02-11
+152,John Mathew,120,Female,Delhi,59733.0,Headphones,-2000,Credit Card,3.0,2024-03-23
+104,DAVID RAJ,44,Female,Bangalore,,Laptop,-2000,Credit Card,2.0,2024-01-05
+100,ANITA ShaRMA,48,Female,Chennai,69326.0,Headphones,-2000,Cash,2.0,2024-03-09
+117,John Mathew,52,Male,Bangalore,76908.0,Mobile,33876,Debit Card,5.0,2024-03-14
+88,david raj,47,Female,Pune,,Smartwatch,-2000,UPI,2.0,2024-02-20
+35,joHn mATHEW,120,Male,Chennai,,Headphones,36772,Cash,2.0,2024-02-04
+75,kiran patel,43,Female,Mumbai,87295.0,Tablet,-2000,Debit Card,1.0,2024-02-20
+122,Ravi Kumar,36,Female,Delhi,66876.0,Headphones,-2000,Debit Card,4.0,2024-02-01
+214,priya reddy,32,Female,Bangalore,8500000.0,Smartwatch,5000,Cash,3.0,2024-04-20
+21,joHn MAtheW,24,Female,Chennai,,Smartwatch,-2000,UPI,,2024-04-14
+189,kiran patel,28,Male,Delhi,61915.0,Smartwatch,44099,Cash,3.0,2024-04-02
+72,Priya Reddy,120,Male,Kolkata,50858.0,Tablet,36664,Cash,3.0,2024-03-27
+107,aNITA SharMa,120,Male,Pune,68063.0,Smartwatch,-2000,Credit Card,1.0,2024-02-15
+15,Asha Nair,32,Male,Pune,,Headphones,-2000,UPI,,2024-03-24
+93,JOHN MATHEW,120,Female,Kolkata,43001.0,Tablet,34748,Debit Card,4.0,2024-02-27
+180,PRIYA REDDY,120,Female,Chennai,81505.0,Headphones,9193,Credit Card,,2024-03-16
+103,JOHN MATHEW,52,Female,Hyderabad,87024.0,Headphones,24410,Cash,1.0,2024-02-20
